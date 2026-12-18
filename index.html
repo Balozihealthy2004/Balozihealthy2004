@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#176b45">
+<title>Balozi Healthy</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">🌿 BALOZI HEALTHY</div><div class="tag">Afya bora, maisha bora</div></header>
+<main>
+<section class="welcome"><h1>Karibu!</h1><p>Safari yako ya afya inaanzia hapa.</p><div class="date" id="today"></div></section>
+<section class="grid">
+  <article class="tile water"><div class="emoji">💧</div><h2>Maji</h2><p id="waterCount">0 ml leo</p><button onclick="addWater()">Ongeza glasi (250 ml)</button></article>
+  <article class="tile food"><div class="emoji">🥗</div><h2>Lishe</h2><p>Rekodi mlo wako</p><input id="meal" placeholder="Ulikula nini?"><button onclick="addMeal()">Hifadhi chakula</button><ul id="meals"></ul></article>
+  <article class="tile exercise"><div class="emoji">🏃</div><h2>Mazoezi</h2><p>Rekodi dakika za mazoezi</p><input id="exercise" type="number" min="1" placeholder="Dakika"><button onclick="addExercise()">Hifadhi mazoezi</button><p id="exerciseTotal"></p></article>
+  <article class="tile sleep"><div class="emoji">🌙</div><h2>Usingizi</h2><p>Rekodi saa ulizolala</p><input id="sleep" type="number" min="0" max="24" step=".5" placeholder="Saa"><button onclick="addSleep()">Hifadhi usingizi</button><p id="sleepTotal"></p></article>
+</section>
+<section class="summary"><h2>Muhtasari wa leo</h2><p id="summary">Anza kurekodi maendeleo yako ya afya.</p></section>
+</main>
+<footer>BALOZI HEALTHY · Taarifa zako zinabaki kwenye simu hii.</footer>
+<script src="app.js"></script>
+</body></html>
